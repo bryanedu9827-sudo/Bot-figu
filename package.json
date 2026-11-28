@@ -1,0 +1,13 @@
+{
+  "name": "audiosticker-bot",
+  "version": "1.0.0",
+  "description": "Bot de figurinhas com áudio para WhatsApp",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "qrcode-terminal": "latest"
+  }
+}
